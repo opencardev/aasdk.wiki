@@ -1,0 +1,92 @@
+---
+title: include/aasdk/USB/ConnectedAccessoriesEnumerator.hpp
+
+---
+
+# include/aasdk/USB/ConnectedAccessoriesEnumerator.hpp
+
+
+
+## Namespaces
+
+| Name           |
+| -------------- |
+| **[aasdk](/Namespaces/d7/dc6/namespaceaasdk.md)**  |
+| **[aasdk::usb](/Namespaces/d3/df9/namespaceaasdk_1_1usb.md)**  |
+
+## Classes
+
+|                | Name           |
+| -------------- | -------------- |
+| class | **[aasdk::usb::ConnectedAccessoriesEnumerator](/Classes/d8/de5/classaasdk_1_1usb_1_1ConnectedAccessoriesEnumerator.md)**  |
+
+
+
+
+## Source code
+
+```cpp
+// This file is part of aasdk library project.
+// Copyright (C) 2018 f1x.studio (Michal Szwaj)
+// Copyright (C) 2024 CubeOne (Simon Dean - simon.dean@cubeone.co.uk)
+// Copyright (C) 2026 OpenCarDev (Matthew Hilton - matthilton2005@gmail.com)
+//
+// aasdk is free software: you can redistribute it and/or modify
+// it under the terms of the GNU General Public License as published by
+// the Free Software Foundation; either version 3 of the License, or
+// (at your option) any later version.
+//
+// aasdk is distributed in the hope that it will be useful,
+// but WITHOUT ANY WARRANTY; without even the implied warranty of
+// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+// GNU General Public License for more details.
+//
+// You should have received a copy of the GNU General Public License
+// along with aasdk. If not, see <http://www.gnu.org/licenses/>.
+
+#pragma once
+
+#include <utility>
+#include <boost/asio.hpp>
+#include <aasdk/USB/IUSBWrapper.hpp>
+#include <aasdk/USB/IAccessoryModeQueryChainFactory.hpp>
+#include <aasdk/USB/IConnectedAccessoriesEnumerator.hpp>
+
+
+namespace aasdk::usb {
+
+    class ConnectedAccessoriesEnumerator
+        : public IConnectedAccessoriesEnumerator, public std::enable_shared_from_this<ConnectedAccessoriesEnumerator> {
+    public:
+      ConnectedAccessoriesEnumerator(IUSBWrapper &usbWrapper, boost::asio::io_service &ioService,
+                                     IAccessoryModeQueryChainFactory &queryChainFactory);
+
+      void enumerate(Promise::Pointer promise) override;
+
+      void cancel() override;
+
+    private:
+      using std::enable_shared_from_this<ConnectedAccessoriesEnumerator>::shared_from_this;
+
+      void queryNextDevice();
+
+      DeviceHandle getNextDeviceHandle();
+
+      void reset();
+
+      IUSBWrapper &usbWrapper_;
+      boost::asio::io_service::strand strand_;
+      IAccessoryModeQueryChainFactory &queryChainFactory_;
+      IAccessoryModeQueryChain::Pointer queryChain_;
+      Promise::Pointer promise_;
+      DeviceListHandle deviceListHandle_;
+      DeviceList::iterator actualDeviceIter_;
+    };
+
+}
+```
+
+
+-------------------------------
+
+Updated on 2026-01-27 at 22:19:48 +0000

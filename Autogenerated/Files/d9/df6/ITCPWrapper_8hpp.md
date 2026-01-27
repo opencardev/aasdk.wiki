@@ -1,0 +1,84 @@
+---
+title: include/aasdk/TCP/ITCPWrapper.hpp
+
+---
+
+# include/aasdk/TCP/ITCPWrapper.hpp
+
+
+
+## Namespaces
+
+| Name           |
+| -------------- |
+| **[aasdk](/Namespaces/d7/dc6/namespaceaasdk.md)**  |
+| **[aasdk::tcp](/Namespaces/db/de5/namespaceaasdk_1_1tcp.md)**  |
+
+## Classes
+
+|                | Name           |
+| -------------- | -------------- |
+| class | **[aasdk::tcp::ITCPWrapper](/Classes/df/d74/classaasdk_1_1tcp_1_1ITCPWrapper.md)**  |
+
+
+
+
+## Source code
+
+```cpp
+// This file is part of aasdk library project.
+// Copyright (C) 2018 f1x.studio (Michal Szwaj)
+// Copyright (C) 2024 CubeOne (Simon Dean - simon.dean@cubeone.co.uk)
+// Copyright (C) 2026 OpenCarDev (Matthew Hilton - matthilton2005@gmail.com)
+//
+// aasdk is free software: you can redistribute it and/or modify
+// it under the terms of the GNU General Public License as published by
+// the Free Software Foundation; either version 3 of the License, or
+// (at your option) any later version.
+//
+// aasdk is distributed in the hope that it will be useful,
+// but WITHOUT ANY WARRANTY; without even the implied warranty of
+// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+// GNU General Public License for more details.
+//
+// You should have received a copy of the GNU General Public License
+// along with aasdk. If not, see <http://www.gnu.org/licenses/>.
+
+#pragma once
+
+#include <functional>
+#include <utility>
+#include <boost/asio/ip/tcp.hpp>
+#include <aasdk/Common/Data.hpp>
+
+
+namespace aasdk::tcp {
+
+    class ITCPWrapper {
+    public:
+      using Handler = std::function<void(const boost::system::error_code &, size_t)>;
+      using ConnectHandler = std::function<void(const boost::system::error_code &)>;
+
+      virtual ~ITCPWrapper() = default;
+
+      virtual void
+      asyncWrite(boost::asio::ip::tcp::socket &socket, common::DataConstBuffer buffer, Handler handler) = 0;
+
+      virtual void asyncRead(boost::asio::ip::tcp::socket &socket, common::DataBuffer buffer, Handler handler) = 0;
+
+      virtual void close(boost::asio::ip::tcp::socket &socket) = 0;
+
+      virtual void asyncConnect(boost::asio::ip::tcp::socket &socket, const std::string &hostname, uint16_t port,
+                                ConnectHandler handler) = 0;
+
+      virtual boost::system::error_code
+      connect(boost::asio::ip::tcp::socket &socket, const std::string &hostname, uint16_t port) = 0;
+    };
+
+}
+```
+
+
+-------------------------------
+
+Updated on 2026-01-27 at 22:19:48 +0000

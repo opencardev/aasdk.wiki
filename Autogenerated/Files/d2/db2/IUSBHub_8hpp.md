@@ -1,0 +1,79 @@
+---
+title: include/aasdk/USB/IUSBHub.hpp
+
+---
+
+# include/aasdk/USB/IUSBHub.hpp
+
+
+
+## Namespaces
+
+| Name           |
+| -------------- |
+| **[aasdk](/Namespaces/d7/dc6/namespaceaasdk.md)**  |
+| **[aasdk::usb](/Namespaces/d3/df9/namespaceaasdk_1_1usb.md)**  |
+
+## Classes
+
+|                | Name           |
+| -------------- | -------------- |
+| class | **[aasdk::usb::IUSBHub](/Classes/d5/d24/classaasdk_1_1usb_1_1IUSBHub.md)** <br>Abstract interface for USB device discovery and hotplug handling.  |
+
+
+
+
+## Source code
+
+```cpp
+// This file is part of aasdk library project.
+// Copyright (C) 2018 f1x.studio (Michal Szwaj)
+// Copyright (C) 2024 CubeOne (Simon Dean - simon.dean@cubeone.co.uk)
+// Copyright (C) 2026 OpenCarDev (Matthew Hilton - matthilton2005@gmail.com)
+//
+// aasdk is free software: you can redistribute it and/or modify
+// it under the terms of the GNU General Public License as published by
+// the Free Software Foundation; either version 3 of the License, or
+// (at your option) any later version.
+//
+// aasdk is distributed in the hope that it will be useful,
+// but WITHOUT ANY WARRANTY; without even the implied warranty of
+// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+// GNU General Public License for more details.
+//
+// You should have received a copy of the GNU General Public License
+// along with aasdk. If not, see <http://www.gnu.org/licenses/>.
+
+#pragma once
+
+#include <memory>
+#include <functional>
+#include <aasdk/USB/IUSBWrapper.hpp>
+#include <aasdk/Error/Error.hpp>
+#include <aasdk/IO/Promise.hpp>
+
+
+namespace aasdk::usb {
+
+    class IUSBHub {
+    public:
+      using Pointer = std::shared_ptr<IUSBHub>;
+
+      using Promise = io::Promise<DeviceHandle>;
+
+      IUSBHub() = default;
+
+      virtual ~IUSBHub() = default;
+
+      virtual void start(Promise::Pointer promise) = 0;
+
+      virtual void cancel() = 0;
+    };
+
+}
+```
+
+
+-------------------------------
+
+Updated on 2026-01-27 at 22:19:48 +0000

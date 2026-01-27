@@ -1,0 +1,92 @@
+---
+title: src/Transport/DataSink.cpp
+
+---
+
+# src/Transport/DataSink.cpp
+
+
+
+## Namespaces
+
+| Name           |
+| -------------- |
+| **[aasdk](/Namespaces/d7/dc6/namespaceaasdk.md)**  |
+| **[aasdk::transport](/Namespaces/de/dba/namespaceaasdk_1_1transport.md)**  |
+
+
+
+
+## Source code
+
+```cpp
+// This file is part of aasdk library project.
+// Copyright (C) 2018 f1x.studio (Michal Szwaj)
+// Copyright (C) 2024 CubeOne (Simon Dean - simon.dean@cubeone.co.uk)
+// Copyright (C) 2026 OpenCarDev (Matthew Hilton - matthilton2005@gmail.com)
+//
+// aasdk is free software: you can redistribute it and/or modify
+// it under the terms of the GNU General Public License as published by
+// the Free Software Foundation; either version 3 of the License, or
+// (at your option) any later version.
+//
+// aasdk is distributed in the hope that it will be useful,
+// but WITHOUT ANY WARRANTY; without even the implied warranty of
+// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+// GNU General Public License for more details.
+//
+// You should have received a copy of the GNU General Public License
+// along with aasdk. If not, see <http://www.gnu.org/licenses/>.
+
+#include <cstring>
+#include <aasdk/Transport/DataSink.hpp>
+#include <aasdk/Error/Error.hpp>
+
+
+namespace aasdk {
+  namespace transport {
+
+    DataSink::DataSink()
+        : data_(common::cStaticDataSize) {
+    }
+
+    common::DataBuffer DataSink::fill() {
+      const auto offset = data_.size();
+      data_.resize(data_.size() + cChunkSize);
+
+      auto ptr = data_.is_linearized() ? &data_[offset] : data_.linearize() + offset;
+      return common::DataBuffer(ptr, cChunkSize);
+    }
+
+    void DataSink::commit(common::Data::size_type size) {
+      if (size > cChunkSize) {
+        throw error::Error(error::ErrorCode::DATA_SINK_COMMIT_OVERFLOW);
+      }
+
+      data_.erase_end((cChunkSize - size));
+    }
+
+    common::Data::size_type DataSink::getAvailableSize() {
+      return data_.size();
+    }
+
+    common::Data DataSink::consume(common::Data::size_type size) {
+      if (size > data_.size()) {
+        throw error::Error(error::ErrorCode::DATA_SINK_CONSUME_UNDERFLOW);
+      }
+
+      common::Data data(size, 0);
+      std::copy(data_.begin(), data_.begin() + size, data.begin());
+      data_.erase_begin(size);
+
+      return data;
+    }
+
+  }
+}
+```
+
+
+-------------------------------
+
+Updated on 2026-01-27 at 22:19:48 +0000
