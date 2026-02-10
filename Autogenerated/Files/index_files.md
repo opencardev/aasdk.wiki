@@ -10,6 +10,7 @@ title: Files
 
 * **dir [include](/Files/dir_d44c64559bbebec7f509842c48db8b23.md#dir-include)** 
     * **dir [include/aasdk](/Files/dir_aaec2b8b9ac06749e793995aab91c860.md#dir-include/aasdk)** 
+        * **file [hpp](/Files/de/dfe/BackwardCompatibility_8hpp.md#file-backwardcompatibility.hpp)** <br>Backward compatibility layer for AASDK API changes. 
         * **file [hpp](/Files/d6/d76/Version_8hpp.md#file-version.hpp)** 
         * **dir [include/aasdk/Channel](/Files/dir_02cd33a8f6753fafd20258d4165b2daf.md#dir-include/aasdk/channel)** 
             * **file [hpp](/Files/d7/d42/Channel_8hpp.md#file-channel.hpp)** 
@@ -262,4 +263,4 @@ title: Files
 
 -------------------------------
 
-Updated on 2026-01-27 at 22:19:48 +0000
+Updated on 2026-02-10 at 19:22:36 +0000
