@@ -19,17 +19,17 @@ Inherited by [aasdk::tcp::TCPEndpoint](/Classes/df/ddf/classaasdk_1_1tcp_1_1TCPE
 |                | Name           |
 | -------------- | -------------- |
 | using std::shared_ptr< [ITCPEndpoint](/Classes/da/d89/classaasdk_1_1tcp_1_1ITCPEndpoint.md) > | **[Pointer](/Classes/da/d89/classaasdk_1_1tcp_1_1ITCPEndpoint.md#using-pointer)**  |
-| using [io::Promise](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md)< [size_t](/Classes/da/d89/classaasdk_1_1tcp_1_1ITCPEndpoint.md#using-promise) > | **[Promise](/Classes/da/d89/classaasdk_1_1tcp_1_1ITCPEndpoint.md#using-promise)**  |
-| using std::shared_ptr< [boost::asio::ip::tcp::socket](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#function-promise) > | **[SocketPointer](/Classes/da/d89/classaasdk_1_1tcp_1_1ITCPEndpoint.md#using-socketpointer)**  |
+| using [io::Promise](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md)< size_t > | **[Promise](/Classes/da/d89/classaasdk_1_1tcp_1_1ITCPEndpoint.md#using-promise)**  |
+| using std::shared_ptr< boost::asio::ip::tcp::socket > | **[SocketPointer](/Classes/da/d89/classaasdk_1_1tcp_1_1ITCPEndpoint.md#using-socketpointer)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
 | virtual | **[~ITCPEndpoint](/Classes/da/d89/classaasdk_1_1tcp_1_1ITCPEndpoint.md#function-~itcpendpoint)**() =default |
-| virtual [void](/Classes/da/d89/classaasdk_1_1tcp_1_1ITCPEndpoint.md#using-promise) | **[send](/Classes/da/d89/classaasdk_1_1tcp_1_1ITCPEndpoint.md#function-send)**([common::DataConstBuffer](/Classes/d8/d8a/structaasdk_1_1common_1_1DataConstBuffer.md) buffer, [Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) promise) =0 |
-| virtual [void](/Classes/da/d89/classaasdk_1_1tcp_1_1ITCPEndpoint.md#using-promise) | **[receive](/Classes/da/d89/classaasdk_1_1tcp_1_1ITCPEndpoint.md#function-receive)**([common::DataBuffer](/Classes/dc/d47/structaasdk_1_1common_1_1DataBuffer.md) buffer, [Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) promise) =0 |
-| virtual [void](/Classes/da/d89/classaasdk_1_1tcp_1_1ITCPEndpoint.md#using-promise) | **[stop](/Classes/da/d89/classaasdk_1_1tcp_1_1ITCPEndpoint.md#function-stop)**() =0 |
+| virtual void | **[send](/Classes/da/d89/classaasdk_1_1tcp_1_1ITCPEndpoint.md#function-send)**([common::DataConstBuffer](/Classes/d8/d8a/structaasdk_1_1common_1_1DataConstBuffer.md) buffer, [Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) promise) =0 |
+| virtual void | **[receive](/Classes/da/d89/classaasdk_1_1tcp_1_1ITCPEndpoint.md#function-receive)**([common::DataBuffer](/Classes/dc/d47/structaasdk_1_1common_1_1DataBuffer.md) buffer, [Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) promise) =0 |
+| virtual void | **[stop](/Classes/da/d89/classaasdk_1_1tcp_1_1ITCPEndpoint.md#function-stop)**() =0 |
 
 ## Public Types Documentation
 
@@ -101,4 +101,4 @@ virtual void stop() =0
 
 -------------------------------
 
-Updated on 2026-02-10 at 19:22:35 +0000
+Updated on 2026-03-15 at 09:02:41 +0000

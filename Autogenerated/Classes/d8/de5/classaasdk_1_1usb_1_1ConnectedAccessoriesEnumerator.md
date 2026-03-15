@@ -18,9 +18,9 @@ Inherits from [aasdk::usb::IConnectedAccessoriesEnumerator](/Classes/d9/d47/clas
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[ConnectedAccessoriesEnumerator](/Classes/d8/de5/classaasdk_1_1usb_1_1ConnectedAccessoriesEnumerator.md#function-connectedaccessoriesenumerator)**([IUSBWrapper](/Classes/d2/d62/classaasdk_1_1usb_1_1IUSBWrapper.md) & usbWrapper, [boost::asio::io_service](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#function-promise) & ioService, [IAccessoryModeQueryChainFactory](/Classes/df/d50/classaasdk_1_1usb_1_1IAccessoryModeQueryChainFactory.md) & queryChainFactory) |
-| virtual [void](/Classes/d9/d47/classaasdk_1_1usb_1_1IConnectedAccessoriesEnumerator.md#using-promise) | **[enumerate](/Classes/d8/de5/classaasdk_1_1usb_1_1ConnectedAccessoriesEnumerator.md#function-enumerate)**([Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) promise) override |
-| virtual [void](/Classes/d9/d47/classaasdk_1_1usb_1_1IConnectedAccessoriesEnumerator.md#using-promise) | **[cancel](/Classes/d8/de5/classaasdk_1_1usb_1_1ConnectedAccessoriesEnumerator.md#function-cancel)**() override |
+| | **[ConnectedAccessoriesEnumerator](/Classes/d8/de5/classaasdk_1_1usb_1_1ConnectedAccessoriesEnumerator.md#function-connectedaccessoriesenumerator)**([IUSBWrapper](/Classes/d2/d62/classaasdk_1_1usb_1_1IUSBWrapper.md) & usbWrapper, boost::asio::io_service & ioService, [IAccessoryModeQueryChainFactory](/Classes/df/d50/classaasdk_1_1usb_1_1IAccessoryModeQueryChainFactory.md) & queryChainFactory) |
+| virtual void | **[enumerate](/Classes/d8/de5/classaasdk_1_1usb_1_1ConnectedAccessoriesEnumerator.md#function-enumerate)**([Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) promise) override |
+| virtual void | **[cancel](/Classes/d8/de5/classaasdk_1_1usb_1_1ConnectedAccessoriesEnumerator.md#function-cancel)**() override |
 
 ## Additional inherited members
 
@@ -29,7 +29,7 @@ Inherits from [aasdk::usb::IConnectedAccessoriesEnumerator](/Classes/d9/d47/clas
 |                | Name           |
 | -------------- | -------------- |
 | using std::shared_ptr< [IConnectedAccessoriesEnumerator](/Classes/d9/d47/classaasdk_1_1usb_1_1IConnectedAccessoriesEnumerator.md) > | **[Pointer](/Classes/d9/d47/classaasdk_1_1usb_1_1IConnectedAccessoriesEnumerator.md#using-pointer)**  |
-| using [io::Promise](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md)< [bool](/Classes/d9/d47/classaasdk_1_1usb_1_1IConnectedAccessoriesEnumerator.md#using-promise) > | **[Promise](/Classes/d9/d47/classaasdk_1_1usb_1_1IConnectedAccessoriesEnumerator.md#using-promise)**  |
+| using [io::Promise](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md)< bool > | **[Promise](/Classes/d9/d47/classaasdk_1_1usb_1_1IConnectedAccessoriesEnumerator.md#using-promise)**  |
 
 **Public Functions inherited from [aasdk::usb::IConnectedAccessoriesEnumerator](/Classes/d9/d47/classaasdk_1_1usb_1_1IConnectedAccessoriesEnumerator.md)**
 
@@ -75,4 +75,4 @@ virtual void cancel() override
 
 -------------------------------
 
-Updated on 2026-02-10 at 19:22:35 +0000
+Updated on 2026-03-15 at 09:02:41 +0000

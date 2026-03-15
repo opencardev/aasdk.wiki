@@ -27,8 +27,8 @@ Inherited by [aasdk::usb::AccessoryModeQuery](/Classes/d3/d95/classaasdk_1_1usb_
 | -------------- | -------------- |
 | | **[IAccessoryModeQuery](/Classes/d4/d67/classaasdk_1_1usb_1_1IAccessoryModeQuery.md#function-iaccessorymodequery)**() =default |
 | virtual | **[~IAccessoryModeQuery](/Classes/d4/d67/classaasdk_1_1usb_1_1IAccessoryModeQuery.md#function-~iaccessorymodequery)**() =default |
-| virtual [void](/Classes/d4/d67/classaasdk_1_1usb_1_1IAccessoryModeQuery.md#using-promise) | **[start](/Classes/d4/d67/classaasdk_1_1usb_1_1IAccessoryModeQuery.md#function-start)**([Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) promise) =0 |
-| virtual [void](/Classes/d4/d67/classaasdk_1_1usb_1_1IAccessoryModeQuery.md#using-promise) | **[cancel](/Classes/d4/d67/classaasdk_1_1usb_1_1IAccessoryModeQuery.md#function-cancel)**() =0 |
+| virtual void | **[start](/Classes/d4/d67/classaasdk_1_1usb_1_1IAccessoryModeQuery.md#function-start)**([Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) promise) =0 |
+| virtual void | **[cancel](/Classes/d4/d67/classaasdk_1_1usb_1_1IAccessoryModeQuery.md#function-cancel)**() =0 |
 
 ## Public Types Documentation
 
@@ -86,4 +86,4 @@ virtual void cancel() =0
 
 -------------------------------
 
-Updated on 2026-02-10 at 19:22:35 +0000
+Updated on 2026-03-15 at 09:02:41 +0000

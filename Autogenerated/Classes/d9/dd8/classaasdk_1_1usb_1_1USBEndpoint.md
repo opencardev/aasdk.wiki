@@ -18,14 +18,14 @@ Inherits from [aasdk::usb::IUSBEndpoint](/Classes/d8/d81/classaasdk_1_1usb_1_1IU
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[USBEndpoint](/Classes/d9/dd8/classaasdk_1_1usb_1_1USBEndpoint.md#function-usbendpoint)**([IUSBWrapper](/Classes/d2/d62/classaasdk_1_1usb_1_1IUSBWrapper.md) & usbWrapper, [boost::asio::io_service](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#function-promise) & ioService, [DeviceHandle](/Namespaces/d3/df9/namespaceaasdk_1_1usb.md#using-devicehandle) handle, [uint8_t](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#using-promise) endpointAddress =0x00) |
-| | **[USBEndpoint](/Classes/d9/dd8/classaasdk_1_1usb_1_1USBEndpoint.md#function-usbendpoint)**([const](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#using-promise)[USBEndpoint](/Classes/d9/dd8/classaasdk_1_1usb_1_1USBEndpoint.md) & ) =delete |
-| [USBEndpoint](/Classes/d9/dd8/classaasdk_1_1usb_1_1USBEndpoint.md) & | **[operator=](/Classes/d9/dd8/classaasdk_1_1usb_1_1USBEndpoint.md#function-operator=)**([const](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#using-promise)[USBEndpoint](/Classes/d9/dd8/classaasdk_1_1usb_1_1USBEndpoint.md) & ) =delete |
-| virtual [void](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#using-promise) | **[controlTransfer](/Classes/d9/dd8/classaasdk_1_1usb_1_1USBEndpoint.md#function-controltransfer)**([common::DataBuffer](/Classes/dc/d47/structaasdk_1_1common_1_1DataBuffer.md) buffer, [uint32_t](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#using-promise) timeout, [Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) promise) override |
-| virtual [void](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#using-promise) | **[bulkTransfer](/Classes/d9/dd8/classaasdk_1_1usb_1_1USBEndpoint.md#function-bulktransfer)**([common::DataBuffer](/Classes/dc/d47/structaasdk_1_1common_1_1DataBuffer.md) buffer, [uint32_t](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#using-promise) timeout, [Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) promise) override |
-| virtual [void](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#using-promise) | **[interruptTransfer](/Classes/d9/dd8/classaasdk_1_1usb_1_1USBEndpoint.md#function-interrupttransfer)**([common::DataBuffer](/Classes/dc/d47/structaasdk_1_1common_1_1DataBuffer.md) buffer, [uint32_t](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#using-promise) timeout, [Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) promise) override |
-| virtual [uint8_t](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#using-promise) | **[getAddress](/Classes/d9/dd8/classaasdk_1_1usb_1_1USBEndpoint.md#function-getaddress)**() override |
-| virtual [void](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#using-promise) | **[cancelTransfers](/Classes/d9/dd8/classaasdk_1_1usb_1_1USBEndpoint.md#function-canceltransfers)**() override |
+| | **[USBEndpoint](/Classes/d9/dd8/classaasdk_1_1usb_1_1USBEndpoint.md#function-usbendpoint)**([IUSBWrapper](/Classes/d2/d62/classaasdk_1_1usb_1_1IUSBWrapper.md) & usbWrapper, boost::asio::io_service & ioService, [DeviceHandle](/Namespaces/d3/df9/namespaceaasdk_1_1usb.md#using-devicehandle) handle, uint8_t endpointAddress =0x00) |
+| | **[USBEndpoint](/Classes/d9/dd8/classaasdk_1_1usb_1_1USBEndpoint.md#function-usbendpoint)**(const [USBEndpoint](/Classes/d9/dd8/classaasdk_1_1usb_1_1USBEndpoint.md) & ) =delete |
+| [USBEndpoint](/Classes/d9/dd8/classaasdk_1_1usb_1_1USBEndpoint.md) & | **[operator=](/Classes/d9/dd8/classaasdk_1_1usb_1_1USBEndpoint.md#function-operator=)**(const [USBEndpoint](/Classes/d9/dd8/classaasdk_1_1usb_1_1USBEndpoint.md) & ) =delete |
+| virtual void | **[controlTransfer](/Classes/d9/dd8/classaasdk_1_1usb_1_1USBEndpoint.md#function-controltransfer)**([common::DataBuffer](/Classes/dc/d47/structaasdk_1_1common_1_1DataBuffer.md) buffer, uint32_t timeout, [Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) promise) override |
+| virtual void | **[bulkTransfer](/Classes/d9/dd8/classaasdk_1_1usb_1_1USBEndpoint.md#function-bulktransfer)**([common::DataBuffer](/Classes/dc/d47/structaasdk_1_1common_1_1DataBuffer.md) buffer, uint32_t timeout, [Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) promise) override |
+| virtual void | **[interruptTransfer](/Classes/d9/dd8/classaasdk_1_1usb_1_1USBEndpoint.md#function-interrupttransfer)**([common::DataBuffer](/Classes/dc/d47/structaasdk_1_1common_1_1DataBuffer.md) buffer, uint32_t timeout, [Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) promise) override |
+| virtual uint8_t | **[getAddress](/Classes/d9/dd8/classaasdk_1_1usb_1_1USBEndpoint.md#function-getaddress)**() override |
+| virtual void | **[cancelTransfers](/Classes/d9/dd8/classaasdk_1_1usb_1_1USBEndpoint.md#function-canceltransfers)**() override |
 | virtual [DeviceHandle](/Namespaces/d3/df9/namespaceaasdk_1_1usb.md#using-devicehandle) | **[getDeviceHandle](/Classes/d9/dd8/classaasdk_1_1usb_1_1USBEndpoint.md#function-getdevicehandle)**() const override |
 
 ## Additional inherited members
@@ -35,7 +35,7 @@ Inherits from [aasdk::usb::IUSBEndpoint](/Classes/d8/d81/classaasdk_1_1usb_1_1IU
 |                | Name           |
 | -------------- | -------------- |
 | using std::shared_ptr< [IUSBEndpoint](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md) > | **[Pointer](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#using-pointer)**  |
-| using [io::Promise](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md)< [size_t](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#using-promise) > | **[Promise](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#using-promise)**  |
+| using [io::Promise](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md)< size_t > | **[Promise](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#using-promise)**  |
 
 **Public Functions inherited from [aasdk::usb::IUSBEndpoint](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md)**
 
@@ -63,7 +63,7 @@ USBEndpoint(
 
 ```cpp
 USBEndpoint(
-    constUSBEndpoint & 
+    const USBEndpoint & 
 ) =delete
 ```
 
@@ -72,7 +72,7 @@ USBEndpoint(
 
 ```cpp
 USBEndpoint & operator=(
-    constUSBEndpoint & 
+    const USBEndpoint & 
 ) =delete
 ```
 
@@ -151,4 +151,4 @@ virtual DeviceHandle getDeviceHandle() const override
 
 -------------------------------
 
-Updated on 2026-02-10 at 19:22:35 +0000
+Updated on 2026-03-15 at 09:02:41 +0000

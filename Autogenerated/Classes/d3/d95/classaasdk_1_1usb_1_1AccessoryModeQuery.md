@@ -20,21 +20,21 @@ Inherited by [aasdk::usb::AccessoryModeProtocolVersionQuery](/Classes/d3/d07/cla
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[AccessoryModeQuery](/Classes/d3/d95/classaasdk_1_1usb_1_1AccessoryModeQuery.md#function-accessorymodequery)**([boost::asio::io_service](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#function-promise) & ioService, [IUSBEndpoint::Pointer](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#using-pointer) usbEndpoint) |
-| | **[AccessoryModeQuery](/Classes/d3/d95/classaasdk_1_1usb_1_1AccessoryModeQuery.md#function-accessorymodequery)**([const](/Classes/d4/d67/classaasdk_1_1usb_1_1IAccessoryModeQuery.md#using-promise)[AccessoryModeQuery](/Classes/d3/d95/classaasdk_1_1usb_1_1AccessoryModeQuery.md) & ) =delete |
-| [AccessoryModeQuery](/Classes/d3/d95/classaasdk_1_1usb_1_1AccessoryModeQuery.md) & | **[operator=](/Classes/d3/d95/classaasdk_1_1usb_1_1AccessoryModeQuery.md#function-operator=)**([const](/Classes/d4/d67/classaasdk_1_1usb_1_1IAccessoryModeQuery.md#using-promise)[AccessoryModeQuery](/Classes/d3/d95/classaasdk_1_1usb_1_1AccessoryModeQuery.md) & ) =delete |
-| virtual [void](/Classes/d4/d67/classaasdk_1_1usb_1_1IAccessoryModeQuery.md#using-promise) | **[cancel](/Classes/d3/d95/classaasdk_1_1usb_1_1AccessoryModeQuery.md#function-cancel)**() override |
+| | **[AccessoryModeQuery](/Classes/d3/d95/classaasdk_1_1usb_1_1AccessoryModeQuery.md#function-accessorymodequery)**(boost::asio::io_service & ioService, [IUSBEndpoint::Pointer](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#using-pointer) usbEndpoint) |
+| | **[AccessoryModeQuery](/Classes/d3/d95/classaasdk_1_1usb_1_1AccessoryModeQuery.md#function-accessorymodequery)**(const [AccessoryModeQuery](/Classes/d3/d95/classaasdk_1_1usb_1_1AccessoryModeQuery.md) & ) =delete |
+| [AccessoryModeQuery](/Classes/d3/d95/classaasdk_1_1usb_1_1AccessoryModeQuery.md) & | **[operator=](/Classes/d3/d95/classaasdk_1_1usb_1_1AccessoryModeQuery.md#function-operator=)**(const [AccessoryModeQuery](/Classes/d3/d95/classaasdk_1_1usb_1_1AccessoryModeQuery.md) & ) =delete |
+| virtual void | **[cancel](/Classes/d3/d95/classaasdk_1_1usb_1_1AccessoryModeQuery.md#function-cancel)**() override |
 
 ## Protected Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| [boost::asio::io_service::strand](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#function-promise) | **[strand_](/Classes/d3/d95/classaasdk_1_1usb_1_1AccessoryModeQuery.md#variable-strand-)**  |
+| boost::asio::io_service::strand | **[strand_](/Classes/d3/d95/classaasdk_1_1usb_1_1AccessoryModeQuery.md#variable-strand-)**  |
 | [IUSBEndpoint::Pointer](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#using-pointer) | **[usbEndpoint_](/Classes/d3/d95/classaasdk_1_1usb_1_1AccessoryModeQuery.md#variable-usbendpoint-)**  |
 | [common::Data](/Namespaces/d6/d6a/namespaceaasdk_1_1common.md#using-data) | **[data_](/Classes/d3/d95/classaasdk_1_1usb_1_1AccessoryModeQuery.md#variable-data-)**  |
 | [Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) | **[promise_](/Classes/d3/d95/classaasdk_1_1usb_1_1AccessoryModeQuery.md#variable-promise-)**  |
-| [constexpr](/Classes/d4/d67/classaasdk_1_1usb_1_1IAccessoryModeQuery.md#using-promise)[uint32_t](/Classes/d4/d67/classaasdk_1_1usb_1_1IAccessoryModeQuery.md#using-promise) | **[cTransferTimeoutMs](/Classes/d3/d95/classaasdk_1_1usb_1_1AccessoryModeQuery.md#variable-ctransfertimeoutms)**  |
-| [constexpr](/Classes/d4/d67/classaasdk_1_1usb_1_1IAccessoryModeQuery.md#using-promise)[uint32_t](/Classes/d4/d67/classaasdk_1_1usb_1_1IAccessoryModeQuery.md#using-promise) | **[USB_TYPE_VENDOR](/Classes/d3/d95/classaasdk_1_1usb_1_1AccessoryModeQuery.md#variable-usb-type-vendor)**  |
+| constexpr uint32_t | **[cTransferTimeoutMs](/Classes/d3/d95/classaasdk_1_1usb_1_1AccessoryModeQuery.md#variable-ctransfertimeoutms)**  |
+| constexpr uint32_t | **[USB_TYPE_VENDOR](/Classes/d3/d95/classaasdk_1_1usb_1_1AccessoryModeQuery.md#variable-usb-type-vendor)**  |
 
 ## Additional inherited members
 
@@ -51,7 +51,7 @@ Inherited by [aasdk::usb::AccessoryModeProtocolVersionQuery](/Classes/d3/d07/cla
 | -------------- | -------------- |
 | | **[IAccessoryModeQuery](/Classes/d4/d67/classaasdk_1_1usb_1_1IAccessoryModeQuery.md#function-iaccessorymodequery)**() =default |
 | virtual | **[~IAccessoryModeQuery](/Classes/d4/d67/classaasdk_1_1usb_1_1IAccessoryModeQuery.md#function-~iaccessorymodequery)**() =default |
-| virtual [void](/Classes/d4/d67/classaasdk_1_1usb_1_1IAccessoryModeQuery.md#using-promise) | **[start](/Classes/d4/d67/classaasdk_1_1usb_1_1IAccessoryModeQuery.md#function-start)**([Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) promise) =0 |
+| virtual void | **[start](/Classes/d4/d67/classaasdk_1_1usb_1_1IAccessoryModeQuery.md#function-start)**([Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) promise) =0 |
 
 
 ## Public Functions Documentation
@@ -70,7 +70,7 @@ AccessoryModeQuery(
 
 ```cpp
 AccessoryModeQuery(
-    constAccessoryModeQuery & 
+    const AccessoryModeQuery & 
 ) =delete
 ```
 
@@ -79,7 +79,7 @@ AccessoryModeQuery(
 
 ```cpp
 AccessoryModeQuery & operator=(
-    constAccessoryModeQuery & 
+    const AccessoryModeQuery & 
 ) =delete
 ```
 
@@ -127,17 +127,17 @@ Promise::Pointer promise_;
 ### variable cTransferTimeoutMs
 
 ```cpp
-static constexpruint32_t cTransferTimeoutMs = 1000;
+static constexpr uint32_t cTransferTimeoutMs = 1000;
 ```
 
 
 ### variable USB_TYPE_VENDOR
 
 ```cpp
-static constexpruint32_t USB_TYPE_VENDOR = 0x40;
+static constexpr uint32_t USB_TYPE_VENDOR = 0x40;
 ```
 
 
 -------------------------------
 
-Updated on 2026-02-10 at 19:22:35 +0000
+Updated on 2026-03-15 at 09:02:41 +0000

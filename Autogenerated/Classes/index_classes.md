@@ -175,6 +175,8 @@ title: Classes
             * **class [ConnectedAccessoriesEnumeratorUnitTest](/Classes/d3/d31/classaasdk_1_1usb_1_1ut_1_1ConnectedAccessoriesEnumeratorUnitTest.md)** 
             * **class [USBEndpointUnitTest](/Classes/db/da5/classaasdk_1_1usb_1_1ut_1_1USBEndpointUnitTest.md)** 
             * **class [USBHubUnitTest](/Classes/d4/dd9/classaasdk_1_1usb_1_1ut_1_1USBHubUnitTest.md)** 
+* **namespace [aasdk::messenger](/Namespaces/d7/df5/namespaceaasdk_1_1messenger_1_1_0d155.md)** 
+* **namespace [aasdk::messenger](/Namespaces/df/dd7/namespaceaasdk_1_1messenger_1_1_0d149.md)** 
 * **namespace [std](/Namespaces/d8/dcc/namespacestd.md)** 
 * **namespace [testing](/Namespaces/d0/d75/namespacetesting.md)** 
 
@@ -182,4 +184,4 @@ title: Classes
 
 -------------------------------
 
-Updated on 2026-01-27 at 22:19:48 +0000
+Updated on 2026-03-15 at 09:02:41 +0000

@@ -18,11 +18,11 @@ Inherits from [aasdk::usb::IUSBHub](/Classes/d5/d24/classaasdk_1_1usb_1_1IUSBHub
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[USBHub](/Classes/dd/d71/classaasdk_1_1usb_1_1USBHub.md#function-usbhub)**([IUSBWrapper](/Classes/d2/d62/classaasdk_1_1usb_1_1IUSBWrapper.md) & usbWrapper, [boost::asio::io_service](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#function-promise) & ioService, [IAccessoryModeQueryChainFactory](/Classes/df/d50/classaasdk_1_1usb_1_1IAccessoryModeQueryChainFactory.md) & queryChainFactory) |
-| | **[USBHub](/Classes/dd/d71/classaasdk_1_1usb_1_1USBHub.md#function-usbhub)**([const](/Classes/d5/d24/classaasdk_1_1usb_1_1IUSBHub.md#using-promise)[USBHub](/Classes/dd/d71/classaasdk_1_1usb_1_1USBHub.md) & ) =delete |
-| [USBHub](/Classes/dd/d71/classaasdk_1_1usb_1_1USBHub.md) & | **[operator=](/Classes/dd/d71/classaasdk_1_1usb_1_1USBHub.md#function-operator=)**([const](/Classes/d5/d24/classaasdk_1_1usb_1_1IUSBHub.md#using-promise)[USBHub](/Classes/dd/d71/classaasdk_1_1usb_1_1USBHub.md) & ) =delete |
-| virtual [void](/Classes/d5/d24/classaasdk_1_1usb_1_1IUSBHub.md#using-promise) | **[start](/Classes/dd/d71/classaasdk_1_1usb_1_1USBHub.md#function-start)**([Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) promise) override<br>Start monitoring for Android Auto compatible USB devices.  |
-| virtual [void](/Classes/d5/d24/classaasdk_1_1usb_1_1IUSBHub.md#using-promise) | **[cancel](/Classes/dd/d71/classaasdk_1_1usb_1_1USBHub.md#function-cancel)**() override<br>Cancel pending device discovery and reject outstanding promises.  |
+| | **[USBHub](/Classes/dd/d71/classaasdk_1_1usb_1_1USBHub.md#function-usbhub)**([IUSBWrapper](/Classes/d2/d62/classaasdk_1_1usb_1_1IUSBWrapper.md) & usbWrapper, boost::asio::io_service & ioService, [IAccessoryModeQueryChainFactory](/Classes/df/d50/classaasdk_1_1usb_1_1IAccessoryModeQueryChainFactory.md) & queryChainFactory) |
+| | **[USBHub](/Classes/dd/d71/classaasdk_1_1usb_1_1USBHub.md#function-usbhub)**(const [USBHub](/Classes/dd/d71/classaasdk_1_1usb_1_1USBHub.md) & ) =delete |
+| [USBHub](/Classes/dd/d71/classaasdk_1_1usb_1_1USBHub.md) & | **[operator=](/Classes/dd/d71/classaasdk_1_1usb_1_1USBHub.md#function-operator=)**(const [USBHub](/Classes/dd/d71/classaasdk_1_1usb_1_1USBHub.md) & ) =delete |
+| virtual void | **[start](/Classes/dd/d71/classaasdk_1_1usb_1_1USBHub.md#function-start)**([Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) promise) override<br>Start monitoring for Android Auto compatible USB devices.  |
+| virtual void | **[cancel](/Classes/dd/d71/classaasdk_1_1usb_1_1USBHub.md#function-cancel)**() override<br>Cancel pending device discovery and reject outstanding promises.  |
 
 ## Additional inherited members
 
@@ -58,7 +58,7 @@ USBHub(
 
 ```cpp
 USBHub(
-    constUSBHub & 
+    const USBHub & 
 ) =delete
 ```
 
@@ -67,7 +67,7 @@ USBHub(
 
 ```cpp
 USBHub & operator=(
-    constUSBHub & 
+    const USBHub & 
 ) =delete
 ```
 
@@ -117,4 +117,4 @@ Stops monitoring for new devices and rejects all pending [start()](/Classes/dd/d
 
 -------------------------------
 
-Updated on 2026-02-10 at 19:22:35 +0000
+Updated on 2026-03-15 at 09:02:41 +0000

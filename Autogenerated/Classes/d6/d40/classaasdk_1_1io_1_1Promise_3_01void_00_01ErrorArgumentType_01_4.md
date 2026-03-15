@@ -16,29 +16,29 @@ title: aasdk::io::Promise< void, ErrorArgumentType >
 
 |                | Name           |
 | -------------- | -------------- |
-| using [ErrorArgumentType](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md) | **[ErrorType](/Classes/d6/d40/classaasdk_1_1io_1_1Promise_3_01void_00_01ErrorArgumentType_01_4.md#using-errortype)**  |
-| using std::function< [void](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md)()> | **[ResolveHandler](/Classes/d6/d40/classaasdk_1_1io_1_1Promise_3_01void_00_01ErrorArgumentType_01_4.md#using-resolvehandler)**  |
-| using std::function< [void](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md)([ErrorArgumentType](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md))> | **[RejectHandler](/Classes/d6/d40/classaasdk_1_1io_1_1Promise_3_01void_00_01ErrorArgumentType_01_4.md#using-rejecthandler)**  |
+| using ErrorArgumentType | **[ErrorType](/Classes/d6/d40/classaasdk_1_1io_1_1Promise_3_01void_00_01ErrorArgumentType_01_4.md#using-errortype)**  |
+| using std::function< void()> | **[ResolveHandler](/Classes/d6/d40/classaasdk_1_1io_1_1Promise_3_01void_00_01ErrorArgumentType_01_4.md#using-resolvehandler)**  |
+| using std::function< void(ErrorArgumentType)> | **[RejectHandler](/Classes/d6/d40/classaasdk_1_1io_1_1Promise_3_01void_00_01ErrorArgumentType_01_4.md#using-rejecthandler)**  |
 | using std::shared_ptr< [Promise](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md) > | **[Pointer](/Classes/d6/d40/classaasdk_1_1io_1_1Promise_3_01void_00_01ErrorArgumentType_01_4.md#using-pointer)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Promise](/Classes/d6/d40/classaasdk_1_1io_1_1Promise_3_01void_00_01ErrorArgumentType_01_4.md#function-promise)**([const](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md)[Promise](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md) & ) =delete |
-| [Promise](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md) & | **[operator=](/Classes/d6/d40/classaasdk_1_1io_1_1Promise_3_01void_00_01ErrorArgumentType_01_4.md#function-operator=)**([const](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md)[Promise](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md) & ) =delete |
+| | **[Promise](/Classes/d6/d40/classaasdk_1_1io_1_1Promise_3_01void_00_01ErrorArgumentType_01_4.md#function-promise)**(const [Promise](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md) & ) =delete |
+| [Promise](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md) & | **[operator=](/Classes/d6/d40/classaasdk_1_1io_1_1Promise_3_01void_00_01ErrorArgumentType_01_4.md#function-operator=)**(const [Promise](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md) & ) =delete |
 | | **[Promise](/Classes/d6/d40/classaasdk_1_1io_1_1Promise_3_01void_00_01ErrorArgumentType_01_4.md#function-promise)**(boost::asio::io_service & ioService) |
 | | **[Promise](/Classes/d6/d40/classaasdk_1_1io_1_1Promise_3_01void_00_01ErrorArgumentType_01_4.md#function-promise)**(boost::asio::io_service::strand & strand) |
-| [void](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md) | **[then](/Classes/d6/d40/classaasdk_1_1io_1_1Promise_3_01void_00_01ErrorArgumentType_01_4.md#function-then)**([ResolveHandler](/Classes/d6/d40/classaasdk_1_1io_1_1Promise_3_01void_00_01ErrorArgumentType_01_4.md#using-resolvehandler) resolveHandler, [RejectHandler](/Classes/d6/d40/classaasdk_1_1io_1_1Promise_3_01void_00_01ErrorArgumentType_01_4.md#using-rejecthandler) rejectHandler =[RejectHandler](/Classes/d6/d40/classaasdk_1_1io_1_1Promise_3_01void_00_01ErrorArgumentType_01_4.md#using-rejecthandler)()) |
-| [void](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md) | **[resolve](/Classes/d6/d40/classaasdk_1_1io_1_1Promise_3_01void_00_01ErrorArgumentType_01_4.md#function-resolve)**() |
-| [void](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md) | **[reject](/Classes/d6/d40/classaasdk_1_1io_1_1Promise_3_01void_00_01ErrorArgumentType_01_4.md#function-reject)**([ErrorArgumentType](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md) error) |
+| void | **[then](/Classes/d6/d40/classaasdk_1_1io_1_1Promise_3_01void_00_01ErrorArgumentType_01_4.md#function-then)**([ResolveHandler](/Classes/d6/d40/classaasdk_1_1io_1_1Promise_3_01void_00_01ErrorArgumentType_01_4.md#using-resolvehandler) resolveHandler, [RejectHandler](/Classes/d6/d40/classaasdk_1_1io_1_1Promise_3_01void_00_01ErrorArgumentType_01_4.md#using-rejecthandler) rejectHandler =[RejectHandler](/Classes/d6/d40/classaasdk_1_1io_1_1Promise_3_01void_00_01ErrorArgumentType_01_4.md#using-rejecthandler)()) |
+| void | **[resolve](/Classes/d6/d40/classaasdk_1_1io_1_1Promise_3_01void_00_01ErrorArgumentType_01_4.md#function-resolve)**() |
+| void | **[reject](/Classes/d6/d40/classaasdk_1_1io_1_1Promise_3_01void_00_01ErrorArgumentType_01_4.md#function-reject)**(ErrorArgumentType error) |
 | [Pointer](/Classes/d6/d40/classaasdk_1_1io_1_1Promise_3_01void_00_01ErrorArgumentType_01_4.md#using-pointer) | **[defer](/Classes/d6/d40/classaasdk_1_1io_1_1Promise_3_01void_00_01ErrorArgumentType_01_4.md#function-defer)**(boost::asio::io_service & ioService) |
 | [Pointer](/Classes/d6/d40/classaasdk_1_1io_1_1Promise_3_01void_00_01ErrorArgumentType_01_4.md#using-pointer) | **[defer](/Classes/d6/d40/classaasdk_1_1io_1_1Promise_3_01void_00_01ErrorArgumentType_01_4.md#function-defer)**(boost::asio::io_service::strand & strand) |
 
 ## Detailed Description
 
 ```cpp
-template <typenameErrorArgumentType >
+template <typename ErrorArgumentType >
 class aasdk::io::Promise< void, ErrorArgumentType >;
 ```
 
@@ -78,7 +78,7 @@ using aasdk::io::Promise< void, ErrorArgumentType >::Pointer =  std::shared_ptr<
 
 ```cpp
 Promise(
-    constPromise & 
+    const Promise & 
 ) =delete
 ```
 
@@ -87,7 +87,7 @@ Promise(
 
 ```cpp
 Promise & operator=(
-    constPromise & 
+    const Promise & 
 ) =delete
 ```
 
@@ -156,4 +156,4 @@ static inline Pointer defer(
 
 -------------------------------
 
-Updated on 2026-02-10 at 19:22:35 +0000
+Updated on 2026-03-15 at 09:02:41 +0000

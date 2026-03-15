@@ -41,6 +41,8 @@ title: Namespaces
         * **namespace [ut](/Namespaces/d5/d88/namespaceaasdk_1_1transport_1_1ut.md)** 
     * **namespace [usb](/Namespaces/d3/df9/namespaceaasdk_1_1usb.md)** 
         * **namespace [ut](/Namespaces/dd/d95/namespaceaasdk_1_1usb_1_1ut.md)** 
+* **namespace [aasdk::messenger](/Namespaces/d7/df5/namespaceaasdk_1_1messenger_1_1_0d155.md)** 
+* **namespace [aasdk::messenger](/Namespaces/df/dd7/namespaceaasdk_1_1messenger_1_1_0d149.md)** 
 * **namespace [std](/Namespaces/d8/dcc/namespacestd.md)** 
 * **namespace [testing](/Namespaces/d0/d75/namespacetesting.md)** 
 
@@ -48,4 +50,4 @@ title: Namespaces
 
 -------------------------------
 
-Updated on 2026-01-27 at 22:19:48 +0000
+Updated on 2026-03-15 at 09:02:41 +0000

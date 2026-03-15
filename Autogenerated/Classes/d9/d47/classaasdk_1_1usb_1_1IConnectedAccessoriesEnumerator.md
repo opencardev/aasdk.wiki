@@ -19,15 +19,15 @@ Inherited by [aasdk::usb::ConnectedAccessoriesEnumerator](/Classes/d8/de5/classa
 |                | Name           |
 | -------------- | -------------- |
 | using std::shared_ptr< [IConnectedAccessoriesEnumerator](/Classes/d9/d47/classaasdk_1_1usb_1_1IConnectedAccessoriesEnumerator.md) > | **[Pointer](/Classes/d9/d47/classaasdk_1_1usb_1_1IConnectedAccessoriesEnumerator.md#using-pointer)**  |
-| using [io::Promise](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md)< [bool](/Classes/d9/d47/classaasdk_1_1usb_1_1IConnectedAccessoriesEnumerator.md#using-promise) > | **[Promise](/Classes/d9/d47/classaasdk_1_1usb_1_1IConnectedAccessoriesEnumerator.md#using-promise)**  |
+| using [io::Promise](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md)< bool > | **[Promise](/Classes/d9/d47/classaasdk_1_1usb_1_1IConnectedAccessoriesEnumerator.md#using-promise)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
 | virtual | **[~IConnectedAccessoriesEnumerator](/Classes/d9/d47/classaasdk_1_1usb_1_1IConnectedAccessoriesEnumerator.md#function-~iconnectedaccessoriesenumerator)**() =default |
-| virtual [void](/Classes/d9/d47/classaasdk_1_1usb_1_1IConnectedAccessoriesEnumerator.md#using-promise) | **[enumerate](/Classes/d9/d47/classaasdk_1_1usb_1_1IConnectedAccessoriesEnumerator.md#function-enumerate)**([Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) promise) =0 |
-| virtual [void](/Classes/d9/d47/classaasdk_1_1usb_1_1IConnectedAccessoriesEnumerator.md#using-promise) | **[cancel](/Classes/d9/d47/classaasdk_1_1usb_1_1IConnectedAccessoriesEnumerator.md#function-cancel)**() =0 |
+| virtual void | **[enumerate](/Classes/d9/d47/classaasdk_1_1usb_1_1IConnectedAccessoriesEnumerator.md#function-enumerate)**([Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) promise) =0 |
+| virtual void | **[cancel](/Classes/d9/d47/classaasdk_1_1usb_1_1IConnectedAccessoriesEnumerator.md#function-cancel)**() =0 |
 
 ## Public Types Documentation
 
@@ -78,4 +78,4 @@ virtual void cancel() =0
 
 -------------------------------
 
-Updated on 2026-02-10 at 19:22:35 +0000
+Updated on 2026-03-15 at 09:02:41 +0000

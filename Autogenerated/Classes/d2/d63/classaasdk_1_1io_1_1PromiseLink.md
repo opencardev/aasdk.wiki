@@ -18,15 +18,15 @@ Inherits from std::enable_shared_from_this< PromiseLink< void, void > >
 
 |                | Name           |
 | -------------- | -------------- |
-| using std::shared_ptr< [PromiseLink](/Classes/d2/d63/classaasdk_1_1io_1_1PromiseLink.md)< [SourceResolveArgumentType](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md), [DestinationResolveArgumentType](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md) > > | **[Pointer](/Classes/d2/d63/classaasdk_1_1io_1_1PromiseLink.md#using-pointer)**  |
-| using std::function< [DestinationResolveArgumentType](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md)([SourceResolveArgumentType](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md))> | **[TransformFunctor](/Classes/d2/d63/classaasdk_1_1io_1_1PromiseLink.md#using-transformfunctor)**  |
+| using std::shared_ptr< [PromiseLink](/Classes/d2/d63/classaasdk_1_1io_1_1PromiseLink.md)< [SourceResolveArgumentType](/Classes/d2/d63/classaasdk_1_1io_1_1PromiseLink.md#function-forward), [DestinationResolveArgumentType](/Classes/d2/d63/classaasdk_1_1io_1_1PromiseLink.md#function-forward) > > | **[Pointer](/Classes/d2/d63/classaasdk_1_1io_1_1PromiseLink.md#using-pointer)**  |
+| using std::function< [DestinationResolveArgumentType](/Classes/d2/d63/classaasdk_1_1io_1_1PromiseLink.md#function-forward)([SourceResolveArgumentType](/Classes/d2/d63/classaasdk_1_1io_1_1PromiseLink.md#function-forward))> | **[TransformFunctor](/Classes/d2/d63/classaasdk_1_1io_1_1PromiseLink.md#using-transformfunctor)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PromiseLink](/Classes/d2/d63/classaasdk_1_1io_1_1PromiseLink.md#function-promiselink)**([typename](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md)[Promise](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md)< [DestinationResolveArgumentType](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md) >[::Pointer](/Classes/d2/d63/classaasdk_1_1io_1_1PromiseLink.md#using-pointer) promise, [TransformFunctor](/Classes/d2/d63/classaasdk_1_1io_1_1PromiseLink.md#using-transformfunctor) transformFunctor) |
-| [void](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md) | **[forward](/Classes/d2/d63/classaasdk_1_1io_1_1PromiseLink.md#function-forward)**([Promise](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md)< [SourceResolveArgumentType](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md) > & source, [typename](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md)[Promise](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md)< [DestinationResolveArgumentType](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md) >[::Pointer](/Classes/d2/d63/classaasdk_1_1io_1_1PromiseLink.md#using-pointer) destination, [TransformFunctor](/Classes/d2/d63/classaasdk_1_1io_1_1PromiseLink.md#using-transformfunctor) transformFunctor =[]([SourceResolveArgumentType](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md) &&[argument](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md)) { [return](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md) std::move([argument](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md));}) |
+| | **[PromiseLink](/Classes/d2/d63/classaasdk_1_1io_1_1PromiseLink.md#function-promiselink)**([typename](/Classes/d2/d63/classaasdk_1_1io_1_1PromiseLink.md#function-forward)[Promise](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md)< [DestinationResolveArgumentType](/Classes/d2/d63/classaasdk_1_1io_1_1PromiseLink.md#function-forward) >[::Pointer](/Classes/d2/d63/classaasdk_1_1io_1_1PromiseLink.md#using-pointer) promise, [TransformFunctor](/Classes/d2/d63/classaasdk_1_1io_1_1PromiseLink.md#using-transformfunctor) transformFunctor) |
+| void | **[forward](/Classes/d2/d63/classaasdk_1_1io_1_1PromiseLink.md#function-forward)**([Promise](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md)< SourceResolveArgumentType > & source, typename [Promise](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md)< DestinationResolveArgumentType >[::Pointer](/Classes/d2/d63/classaasdk_1_1io_1_1PromiseLink.md#using-pointer) destination, [TransformFunctor](/Classes/d2/d63/classaasdk_1_1io_1_1PromiseLink.md#using-transformfunctor) transformFunctor =[](SourceResolveArgumentType &&argument) { return std::move(argument);}) |
 
 ## Detailed Description
 
@@ -69,7 +69,7 @@ inline PromiseLink(
 ```cpp
 static inline void forward(
     Promise< SourceResolveArgumentType > & source,
-    typenamePromise< DestinationResolveArgumentType >::Pointer destination,
+    typename Promise< DestinationResolveArgumentType >::Pointer destination,
     TransformFunctor transformFunctor =[](SourceResolveArgumentType &&argument) { return std::move(argument);}
 )
 ```
@@ -77,4 +77,4 @@ static inline void forward(
 
 -------------------------------
 
-Updated on 2026-02-10 at 19:22:35 +0000
+Updated on 2026-03-15 at 09:02:41 +0000

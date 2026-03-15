@@ -19,10 +19,10 @@ title: aasdk::io::IOContextWrapper
 | | **[IOContextWrapper](/Classes/db/d91/classaasdk_1_1io_1_1IOContextWrapper.md#function-iocontextwrapper)**() |
 | | **[IOContextWrapper](/Classes/db/d91/classaasdk_1_1io_1_1IOContextWrapper.md#function-iocontextwrapper)**(boost::asio::io_service & ioService) |
 | | **[IOContextWrapper](/Classes/db/d91/classaasdk_1_1io_1_1IOContextWrapper.md#function-iocontextwrapper)**(boost::asio::io_service::strand & strand) |
-| template <typenameCompletionHandlerType \> <br>[void](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md) | **[post](/Classes/db/d91/classaasdk_1_1io_1_1IOContextWrapper.md#function-post)**([CompletionHandlerType](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md) && handler) |
-| template <typenameCompletionHandlerType \> <br>[void](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md) | **[dispatch](/Classes/db/d91/classaasdk_1_1io_1_1IOContextWrapper.md#function-dispatch)**([CompletionHandlerType](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md) && handler) |
-| [void](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md) | **[reset](/Classes/db/d91/classaasdk_1_1io_1_1IOContextWrapper.md#function-reset)**() |
-| [bool](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md) | **[isActive](/Classes/db/d91/classaasdk_1_1io_1_1IOContextWrapper.md#function-isactive)**() const |
+| template <typename CompletionHandlerType \> <br>void | **[post](/Classes/db/d91/classaasdk_1_1io_1_1IOContextWrapper.md#function-post)**(CompletionHandlerType && handler) |
+| template <typename CompletionHandlerType \> <br>void | **[dispatch](/Classes/db/d91/classaasdk_1_1io_1_1IOContextWrapper.md#function-dispatch)**(CompletionHandlerType && handler) |
+| void | **[reset](/Classes/db/d91/classaasdk_1_1io_1_1IOContextWrapper.md#function-reset)**() |
+| bool | **[isActive](/Classes/db/d91/classaasdk_1_1io_1_1IOContextWrapper.md#function-isactive)**() const |
 
 ## Public Functions Documentation
 
@@ -54,7 +54,7 @@ explicit IOContextWrapper(
 ### function post
 
 ```cpp
-template <typenameCompletionHandlerType >
+template <typename CompletionHandlerType >
 inline void post(
     CompletionHandlerType && handler
 )
@@ -64,7 +64,7 @@ inline void post(
 ### function dispatch
 
 ```cpp
-template <typenameCompletionHandlerType >
+template <typename CompletionHandlerType >
 inline void dispatch(
     CompletionHandlerType && handler
 )
@@ -87,4 +87,4 @@ bool isActive() const
 
 -------------------------------
 
-Updated on 2026-02-10 at 19:22:35 +0000
+Updated on 2026-03-15 at 09:02:41 +0000

@@ -19,7 +19,7 @@ Inherited by [aasdk::usb::USBEndpoint](/Classes/d9/dd8/classaasdk_1_1usb_1_1USBE
 |                | Name           |
 | -------------- | -------------- |
 | using std::shared_ptr< [IUSBEndpoint](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md) > | **[Pointer](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#using-pointer)**  |
-| using [io::Promise](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md)< [size_t](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#using-promise) > | **[Promise](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#using-promise)**  |
+| using [io::Promise](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md)< size_t > | **[Promise](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#using-promise)**  |
 
 ## Public Functions
 
@@ -27,11 +27,11 @@ Inherited by [aasdk::usb::USBEndpoint](/Classes/d9/dd8/classaasdk_1_1usb_1_1USBE
 | -------------- | -------------- |
 | | **[IUSBEndpoint](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#function-iusbendpoint)**() =default |
 | virtual | **[~IUSBEndpoint](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#function-~iusbendpoint)**() =default |
-| virtual [uint8_t](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#using-promise) | **[getAddress](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#function-getaddress)**() =0 |
-| virtual [void](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#using-promise) | **[controlTransfer](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#function-controltransfer)**([common::DataBuffer](/Classes/dc/d47/structaasdk_1_1common_1_1DataBuffer.md) buffer, [uint32_t](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#using-promise) timeout, [Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) promise) =0 |
-| virtual [void](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#using-promise) | **[bulkTransfer](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#function-bulktransfer)**([common::DataBuffer](/Classes/dc/d47/structaasdk_1_1common_1_1DataBuffer.md) buffer, [uint32_t](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#using-promise) timeout, [Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) promise) =0 |
-| virtual [void](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#using-promise) | **[interruptTransfer](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#function-interrupttransfer)**([common::DataBuffer](/Classes/dc/d47/structaasdk_1_1common_1_1DataBuffer.md) buffer, [uint32_t](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#using-promise) timeout, [Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) promise) =0 |
-| virtual [void](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#using-promise) | **[cancelTransfers](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#function-canceltransfers)**() =0 |
+| virtual uint8_t | **[getAddress](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#function-getaddress)**() =0 |
+| virtual void | **[controlTransfer](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#function-controltransfer)**([common::DataBuffer](/Classes/dc/d47/structaasdk_1_1common_1_1DataBuffer.md) buffer, uint32_t timeout, [Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) promise) =0 |
+| virtual void | **[bulkTransfer](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#function-bulktransfer)**([common::DataBuffer](/Classes/dc/d47/structaasdk_1_1common_1_1DataBuffer.md) buffer, uint32_t timeout, [Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) promise) =0 |
+| virtual void | **[interruptTransfer](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#function-interrupttransfer)**([common::DataBuffer](/Classes/dc/d47/structaasdk_1_1common_1_1DataBuffer.md) buffer, uint32_t timeout, [Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) promise) =0 |
+| virtual void | **[cancelTransfers](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#function-canceltransfers)**() =0 |
 | virtual [DeviceHandle](/Namespaces/d3/df9/namespaceaasdk_1_1usb.md#using-devicehandle) | **[getDeviceHandle](/Classes/d8/d81/classaasdk_1_1usb_1_1IUSBEndpoint.md#function-getdevicehandle)**() const =0 |
 
 ## Public Types Documentation
@@ -140,4 +140,4 @@ virtual DeviceHandle getDeviceHandle() const =0
 
 -------------------------------
 
-Updated on 2026-02-10 at 19:22:35 +0000
+Updated on 2026-03-15 at 09:02:41 +0000

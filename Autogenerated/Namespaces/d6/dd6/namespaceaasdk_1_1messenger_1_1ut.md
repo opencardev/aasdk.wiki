@@ -27,7 +27,10 @@ title: aasdk::messenger::ut
 | | **[TEST_F](/Namespaces/d6/dd6/namespaceaasdk_1_1messenger_1_1ut.md#function-test-f)**([MessageInStreamUnitTest](/Classes/db/d7f/classaasdk_1_1messenger_1_1ut_1_1MessageInStreamUnitTest.md) , MessageInStream_FramePayloadSizeReceiveFailed ) |
 | | **[TEST_F](/Namespaces/d6/dd6/namespaceaasdk_1_1messenger_1_1ut.md#function-test-f)**([MessageInStreamUnitTest](/Classes/db/d7f/classaasdk_1_1messenger_1_1ut_1_1MessageInStreamUnitTest.md) , MessageInStream_FrameHeaderReceiveFailed ) |
 | | **[TEST_F](/Namespaces/d6/dd6/namespaceaasdk_1_1messenger_1_1ut.md#function-test-f)**([MessageInStreamUnitTest](/Classes/db/d7f/classaasdk_1_1messenger_1_1ut_1_1MessageInStreamUnitTest.md) , MessageInStream_ReceiveSplittedMessage ) |
-| | **[TEST_F](/Namespaces/d6/dd6/namespaceaasdk_1_1messenger_1_1ut.md#function-test-f)**([MessageInStreamUnitTest](/Classes/db/d7f/classaasdk_1_1messenger_1_1ut_1_1MessageInStreamUnitTest.md) , MessageInStream_IntertwinedChannels ) |
+| | **[TEST_F](/Namespaces/d6/dd6/namespaceaasdk_1_1messenger_1_1ut.md#function-test-f)**([MessageInStreamUnitTest](/Classes/db/d7f/classaasdk_1_1messenger_1_1ut_1_1MessageInStreamUnitTest.md) , MessageInStream_IntertwinedChannelsContinueReceivingWithoutResolving ) |
+| | **[TEST_F](/Namespaces/d6/dd6/namespaceaasdk_1_1messenger_1_1ut.md#function-test-f)**([MessageInStreamUnitTest](/Classes/db/d7f/classaasdk_1_1messenger_1_1ut_1_1MessageInStreamUnitTest.md) , MessageInStream_InactiveCryptorTlsControlPayloadGetsEncapsulatedSslPrefix ) |
+| | **[TEST_F](/Namespaces/d6/dd6/namespaceaasdk_1_1messenger_1_1ut.md#function-test-f)**([MessageInStreamUnitTest](/Classes/db/d7f/classaasdk_1_1messenger_1_1ut_1_1MessageInStreamUnitTest.md) , MessageInStream_InactiveCryptorNonTlsControlPayloadPassesThroughRaw ) |
+| | **[TEST_F](/Namespaces/d6/dd6/namespaceaasdk_1_1messenger_1_1ut.md#function-test-f)**([MessageInStreamUnitTest](/Classes/db/d7f/classaasdk_1_1messenger_1_1ut_1_1MessageInStreamUnitTest.md) , MessageInStream_InactiveCryptorTlsVideoPayloadDoesNotSynthesizeControlMessageId ) |
 | | **[TEST_F](/Namespaces/d6/dd6/namespaceaasdk_1_1messenger_1_1ut.md#function-test-f)**([MessageInStreamUnitTest](/Classes/db/d7f/classaasdk_1_1messenger_1_1ut_1_1MessageInStreamUnitTest.md) , MessageInStream_RejectWhenInProgress ) |
 | | **[ACTION](/Namespaces/d6/dd6/namespaceaasdk_1_1messenger_1_1ut.md#function-action)**(ThrowSSLWriteException ) |
 | | **[TEST_F](/Namespaces/d6/dd6/namespaceaasdk_1_1messenger_1_1ut.md#function-test-f)**([MessageOutStreamUnitTest](/Classes/de/d76/classaasdk_1_1messenger_1_1ut_1_1MessageOutStreamUnitTest.md) , MessageOutStream_SendPlainMessage ) |
@@ -129,7 +132,37 @@ TEST_F(
 ```cpp
 TEST_F(
     MessageInStreamUnitTest ,
-    MessageInStream_IntertwinedChannels 
+    MessageInStream_IntertwinedChannelsContinueReceivingWithoutResolving 
+)
+```
+
+
+### function TEST_F
+
+```cpp
+TEST_F(
+    MessageInStreamUnitTest ,
+    MessageInStream_InactiveCryptorTlsControlPayloadGetsEncapsulatedSslPrefix 
+)
+```
+
+
+### function TEST_F
+
+```cpp
+TEST_F(
+    MessageInStreamUnitTest ,
+    MessageInStream_InactiveCryptorNonTlsControlPayloadPassesThroughRaw 
+)
+```
+
+
+### function TEST_F
+
+```cpp
+TEST_F(
+    MessageInStreamUnitTest ,
+    MessageInStream_InactiveCryptorTlsVideoPayloadDoesNotSynthesizeControlMessageId 
 )
 ```
 
@@ -269,4 +302,4 @@ TEST_F(
 
 -------------------------------
 
-Updated on 2026-02-10 at 19:22:35 +0000
+Updated on 2026-03-15 at 09:02:41 +0000

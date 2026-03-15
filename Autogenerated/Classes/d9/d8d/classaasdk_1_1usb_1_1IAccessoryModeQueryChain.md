@@ -27,8 +27,8 @@ Inherited by [aasdk::usb::AccessoryModeQueryChain](/Classes/d2/d0a/classaasdk_1_
 | -------------- | -------------- |
 | | **[IAccessoryModeQueryChain](/Classes/d9/d8d/classaasdk_1_1usb_1_1IAccessoryModeQueryChain.md#function-iaccessorymodequerychain)**() =default |
 | virtual | **[~IAccessoryModeQueryChain](/Classes/d9/d8d/classaasdk_1_1usb_1_1IAccessoryModeQueryChain.md#function-~iaccessorymodequerychain)**() =default |
-| virtual [void](/Classes/d9/d8d/classaasdk_1_1usb_1_1IAccessoryModeQueryChain.md#using-promise) | **[start](/Classes/d9/d8d/classaasdk_1_1usb_1_1IAccessoryModeQueryChain.md#function-start)**([DeviceHandle](/Namespaces/d3/df9/namespaceaasdk_1_1usb.md#using-devicehandle) handle, [Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) promise) =0 |
-| virtual [void](/Classes/d9/d8d/classaasdk_1_1usb_1_1IAccessoryModeQueryChain.md#using-promise) | **[cancel](/Classes/d9/d8d/classaasdk_1_1usb_1_1IAccessoryModeQueryChain.md#function-cancel)**() =0 |
+| virtual void | **[start](/Classes/d9/d8d/classaasdk_1_1usb_1_1IAccessoryModeQueryChain.md#function-start)**([DeviceHandle](/Namespaces/d3/df9/namespaceaasdk_1_1usb.md#using-devicehandle) handle, [Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) promise) =0 |
+| virtual void | **[cancel](/Classes/d9/d8d/classaasdk_1_1usb_1_1IAccessoryModeQueryChain.md#function-cancel)**() =0 |
 
 ## Public Types Documentation
 
@@ -87,4 +87,4 @@ virtual void cancel() =0
 
 -------------------------------
 
-Updated on 2026-02-10 at 19:22:35 +0000
+Updated on 2026-03-15 at 09:02:41 +0000

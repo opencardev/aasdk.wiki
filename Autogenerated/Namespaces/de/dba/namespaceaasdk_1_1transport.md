@@ -25,6 +25,23 @@ title: aasdk::transport
 | class | **[aasdk::transport::Transport](/Classes/d8/dec/classaasdk_1_1transport_1_1Transport.md)**  |
 | class | **[aasdk::transport::USBTransport](/Classes/db/df3/classaasdk_1_1transport_1_1USBTransport.md)** <br>Concrete [ITransport](/Classes/db/d87/classaasdk_1_1transport_1_1ITransport.md) implementation for USB bulk transfer communication.  |
 
+## Functions
+
+|                | Name           |
+| -------------- | -------------- |
+| auto | **[sslErrorToString](/Namespaces/de/dba/namespaceaasdk_1_1transport.md#function-sslerrortostring)**(int sslErrorCode) |
+
+
+## Functions Documentation
+
+### function sslErrorToString
+
+```cpp
+static auto sslErrorToString(
+    int sslErrorCode
+)
+```
+
 
 
 
@@ -32,4 +49,4 @@ title: aasdk::transport
 
 -------------------------------
 
-Updated on 2026-02-10 at 19:22:35 +0000
+Updated on 2026-03-15 at 09:02:41 +0000

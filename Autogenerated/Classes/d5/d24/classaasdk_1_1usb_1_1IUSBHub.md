@@ -28,8 +28,8 @@ Inherited by [aasdk::usb::USBHub](/Classes/dd/d71/classaasdk_1_1usb_1_1USBHub.md
 | -------------- | -------------- |
 | | **[IUSBHub](/Classes/d5/d24/classaasdk_1_1usb_1_1IUSBHub.md#function-iusbhub)**() =default |
 | virtual | **[~IUSBHub](/Classes/d5/d24/classaasdk_1_1usb_1_1IUSBHub.md#function-~iusbhub)**() =default |
-| virtual [void](/Classes/d5/d24/classaasdk_1_1usb_1_1IUSBHub.md#using-promise) | **[start](/Classes/d5/d24/classaasdk_1_1usb_1_1IUSBHub.md#function-start)**([Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) promise) =0<br>Start monitoring for Android Auto compatible USB devices.  |
-| virtual [void](/Classes/d5/d24/classaasdk_1_1usb_1_1IUSBHub.md#using-promise) | **[cancel](/Classes/d5/d24/classaasdk_1_1usb_1_1IUSBHub.md#function-cancel)**() =0<br>Cancel pending device discovery and reject outstanding promises.  |
+| virtual void | **[start](/Classes/d5/d24/classaasdk_1_1usb_1_1IUSBHub.md#function-start)**([Promise::Pointer](/Classes/d9/d4b/classaasdk_1_1io_1_1Promise.md#using-pointer) promise) =0<br>Start monitoring for Android Auto compatible USB devices.  |
+| virtual void | **[cancel](/Classes/d5/d24/classaasdk_1_1usb_1_1IUSBHub.md#function-cancel)**() =0<br>Cancel pending device discovery and reject outstanding promises.  |
 
 ## Detailed Description
 
@@ -131,4 +131,4 @@ Stops monitoring for new devices and rejects all pending [start()](/Classes/d5/d
 
 -------------------------------
 
-Updated on 2026-02-10 at 19:22:35 +0000
+Updated on 2026-03-15 at 09:02:41 +0000
